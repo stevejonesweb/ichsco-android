@@ -1,0 +1,7 @@
+<resources>
+    <color name="laravel_primary">#2563EB</color>
+    <color name="laravel_success">#16A34A</color>
+    <color name="laravel_warning">#D97706</color>
+    <color name="laravel_danger">#DC2626</color>
+    <color name="laravel_neutral">#334155</color>
+</resources>

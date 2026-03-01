@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289459381271",
+    "project_id": "ichoose-push",
+    "storage_bucket": "ichoose-push.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289459381271:android:5b7587fbe7f636e748a852",
+        "android_client_info": {
+          "package_name": "org.ichoose.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfSjz_Cu_JVE4FBmTOc0FTwBOyw9qrDlc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

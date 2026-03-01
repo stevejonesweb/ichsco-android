@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">iChoose</string>
+    <string name="login_logo_content_description">iChoose HSCO logo</string>
+    <string name="topbar_open_notifications">Open alerts</string>
+    <string name="topbar_open_profile">Open profile</string>
+    <string name="auth_title">Welcome to iChoose!</string>
+    <string name="auth_subtitle">Sign in to access your account</string>
+    <string name="auth_hero_subtitle">Empowering homeschool families with collaborative learning opportunities</string>
+    <string name="auth_bullet_1">Collaborative learning environment</string>
+    <string name="auth_bullet_2">Supportive community network</string>
+    <string name="auth_bullet_3">Family-centered education</string>
+    <string name="auth_email_label">Email</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_remember_me">Remember me</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_sign_in">Sign In</string>
+    <string name="auth_or">or</string>
+    <string name="auth_join_waitlist">Join our Waitlist</string>
+    <string name="auth_required_fields">Email and password are required.</string>
+    <string name="auth_login_failed">Login failed</string>
+    <string name="fcm_default_notification_channel_id">ichsco_alerts</string>
+</resources>
